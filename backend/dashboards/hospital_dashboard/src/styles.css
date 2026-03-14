@@ -1,0 +1,391 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap");
+
+:root {
+  --bg: #f2f7f6;
+  --bg-accent: #ddeeea;
+  --surface: #ffffff;
+  --surface-soft: #f5fbfa;
+  --text: #123132;
+  --muted: #5a7772;
+  --line: #c7dcd7;
+  --brand: #0a9d72;
+  --brand-deep: #0a6f73;
+  --danger: #c53d3d;
+  --shadow: 0 12px 30px -20px rgba(0, 41, 38, 0.4);
+  font-family: "Outfit", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 90% 10%, #d5ece8 0%, transparent 30%),
+    radial-gradient(circle at 10% 90%, #d7eef2 0%, transparent 35%),
+    linear-gradient(165deg, var(--bg) 0%, var(--bg-accent) 100%);
+}
+
+input,
+select,
+button {
+  font: inherit;
+}
+
+.modernCard {
+  background: linear-gradient(180deg, var(--surface) 0%, var(--surface-soft) 100%);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+}
+
+.loginShell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+}
+
+.loginCard {
+  width: min(520px, 95vw);
+  padding: 1.25rem;
+}
+
+.loginCard h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.loginCard p {
+  color: var(--muted);
+}
+
+.appShell {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 1rem;
+  padding: 1rem;
+  min-height: 100vh;
+}
+
+.sidebar {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+}
+
+.brandBlock h2 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.brandBlock p {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+}
+
+.sideNav {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.navBtn {
+  border: 1px solid var(--line);
+  background: #f1f8f6;
+  color: var(--text);
+  text-align: left;
+  border-radius: 10px;
+  padding: 0.6rem 0.8rem;
+  cursor: pointer;
+}
+
+.navBtn.active {
+  color: #fff;
+  background: linear-gradient(120deg, var(--brand-deep), var(--brand));
+  border-color: transparent;
+}
+
+.contentArea {
+  display: grid;
+  align-content: start;
+  gap: 1rem;
+}
+
+.topBar {
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.topBar h1 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.topBar p {
+  margin: 0.3rem 0 0;
+  color: var(--muted);
+}
+
+.topActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  align-items: center;
+}
+
+input,
+select {
+  min-height: 40px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  padding: 0.5rem 0.75rem;
+  background: #fff;
+  color: var(--text);
+}
+
+button {
+  min-height: 40px;
+  border-radius: 10px;
+  border: 0;
+  padding: 0.5rem 0.9rem;
+  cursor: pointer;
+  background: linear-gradient(125deg, var(--brand-deep), var(--brand));
+  color: #fff;
+  font-weight: 600;
+}
+
+.ghostBtn {
+  background: #f2f8f7;
+  color: var(--text);
+  border: 1px solid var(--line);
+}
+
+.dangerBtn {
+  background: #fff1f1;
+  color: var(--danger);
+  border: 1px solid #efc2c2;
+}
+
+.sectionGrid {
+  display: grid;
+  gap: 1rem;
+}
+
+.sectionGrid--metrics {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.sectionGrid--two {
+  grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+}
+
+.sectionGrid--three {
+  grid-template-columns: minmax(280px, 360px) 1fr minmax(280px, 360px);
+}
+
+.card {
+  background: linear-gradient(180deg, var(--surface) 0%, var(--surface-soft) 100%);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  padding: 1rem;
+}
+
+.card h4 {
+  margin: 0 0 0.8rem;
+  font-size: 1rem;
+}
+
+.subTitle {
+  margin-top: 1rem;
+}
+
+.metricCard p {
+  margin: 0;
+  font-size: 2rem;
+  color: var(--brand-deep);
+  font-weight: 700;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.55rem;
+}
+
+.formGrid button,
+.switchLine {
+  grid-column: 1 / -1;
+}
+
+.switchLine {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--muted);
+}
+
+.tableWrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 0.5rem;
+  border-bottom: 1px solid #e2efec;
+  text-align: left;
+  color: #2e4f49;
+}
+
+.inlineActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.cleanList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.cleanList li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  background: #f7fcfb;
+  border: 1px solid #deedeb;
+  border-radius: 10px;
+  padding: 0.5rem 0.6rem;
+}
+
+.doctorManager .stackRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 0.7rem;
+}
+
+.doctorGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.7rem;
+}
+
+.doctorCard {
+  border: 1px solid #d7ebe7;
+  border-radius: 12px;
+  padding: 0.7rem;
+  background: #fbfefe;
+}
+
+.doctorCard h5 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.doctorCard p {
+  margin: 0.25rem 0 0.5rem;
+  color: var(--muted);
+}
+
+.statusPill {
+  display: inline-block;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  padding: 0.2rem 0.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.statusPill.available {
+  background: #e3f7ee;
+  color: #0f7b55;
+}
+
+.statusPill.unavailable {
+  background: #ffe9e9;
+  color: #bb3c3c;
+}
+
+.editorBox {
+  margin-top: 0.9rem;
+  border: 1px solid #d8e8e5;
+  border-radius: 12px;
+  padding: 0.75rem;
+  background: #f5fbfa;
+}
+
+.editorBox h5 {
+  margin: 0 0 0.6rem;
+}
+
+.mapWrap {
+  border: 1px solid #d6e8e4;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.ambulanceMap {
+  height: 420px;
+  width: 100%;
+}
+
+.feedList li {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+.errorBox {
+  border: 1px solid #f3c2c2;
+  background: #fff2f2;
+  color: var(--danger);
+  border-radius: 12px;
+  padding: 0.75rem;
+}
+
+@media (max-width: 1150px) {
+  .appShell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    position: static;
+  }
+
+  .sideNav {
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  }
+
+  .sectionGrid--three {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .sectionGrid--two,
+  .sectionGrid--metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+}
